@@ -1,0 +1,32 @@
+// Task 1: Create arrays
+let drinks = ["Latte", "Tea", "Espresso"];
+let pastries = ["Croissant", "Muffin", "Bagel"];
+
+// Task 2: Log number of items
+console.log("Number of drinks:", drinks.length); // Output: 3
+console.log("Number of pastries:", pastries.length); // Output: 3
+
+
+// Task 3: Hardcoded access
+console.log("First Drink:", drinks[0]);      // Output: Latte
+console.log("Last Pastry:", pastries[pastries.length - 1]); // Output: Bagel
+console.log("Second Drink:", drinks[1]);    // Output: Tea
+
+// Task 6: Add a new order dynamically
+drinks.push("Flat White");
+console.log("Updated number of drinks:", drinks.length); // Output: 4
+
+// Task 4: Access dynamically with variables
+let drinkIndex = 2; // Accessing "Espresso"
+let pastryIndex = 0; // Accessing "Croissant"
+console.log("Selected Drink:", drinks[drinkIndex]);
+console.log("Selected Pastry:", pastries[pastryIndex]);
+
+// Task 6: Add a new order dynamically
+drinks.push("Flat White");
+console.log("Updated number of drinks:", drinks.length); // Output: 4
+
+// Task 5: Loop through drinks dynamically
+for (let i = 0; i < drinks.length; i++) {
+  console.log("Drink " + (i + 1) + ": " + drinks[i]);
+}
